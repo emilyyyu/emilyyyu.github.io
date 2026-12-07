@@ -91,7 +91,7 @@ title_logo_alt: Veritas logo
             <td>Guangyu Zhu</td>
             <td>MSc</td>
             <td>Neural control with Signal first-order logic</td>
-            <td>February 2026 - Present</td>
+            <td>February 2026 - December 2026</td>
           </tr>
           <tr>
             <td>Enzo Beekman</td>
