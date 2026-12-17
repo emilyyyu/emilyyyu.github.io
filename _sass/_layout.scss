@@ -578,6 +578,7 @@ body.sticky-bottom-footer {
       grid-column: 2;
       grid-row: 1;
       min-width: 0;
+      color: var(--global-text-color);
       line-height: 1.5;
 
       p {
