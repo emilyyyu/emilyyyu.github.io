@@ -97,6 +97,12 @@ ninja.data = [{
           section: "News",},{id: "news-i-will-serve-as-co-chair-for-spin-2027-co-located-in-copenhagen-with-etaps-2027",
           title: 'I will serve as co-chair for SPIN 2027, co-located in Copenhagen with ETAPS...',
           description: "",
+          section: "News",},{id: "news-our-paper-zk-hmc-certifying-sequential-circuit-safety-in-zero-knowledge-was-accepted-to-date-2027",
+          title: 'Our paper, “ZK-HMC: Certifying Sequential Circuit Safety in Zero Knowledge”, was accepted to...',
+          description: "",
+          section: "News",},{id: "news-i-m-really-happy-to-share-that-our-paper-runtime-monitoring-of-supermartingale-certificates-just-got-accepted-to-iclr-2027",
+          title: 'I’m really happy to share that our paper, “Runtime Monitoring of Supermartingale Certificates”,...',
+          description: "",
           section: "News",},{
         id: 'social-email',
         title: 'email',
