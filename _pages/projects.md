@@ -16,6 +16,7 @@ nav_order: 6
 
 ### Member of Program Committee
 
+- International Conference on Theory and Applications of Satisfiability Testing (SAT), 2027
 - International Conference on Computer Aided Verification (CAV), 2027
 - International Joint Conference on Artificial Intelligence (IJCAI), 2027
 - International Conference on Verification, Model Checking, and Abstract Interpretation (VMCAI), 2027
